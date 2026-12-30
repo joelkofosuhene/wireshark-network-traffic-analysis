@@ -1,45 +1,63 @@
-# wireshark-network-traffic-analysis
-Network traffic analysis project using Wireshark to investigate DNS, TCP, IPv6, and TLS communication.
-# Wireshark Network Traffic Analysis
+# Network Traffic Analysis Using Wireshark
 
 ## Project Overview
-This project involved capturing and analyzing network traffic using Wireshark on macOS. The goal was to understand how network communication works and investigate common protocols and connection behaviors.
+
+This project involved analyzing network traffic using Wireshark to understand network communication, inspect protocols, and investigate potentially unusual network behavior.
+
+A packet capture containing **286 packets** was examined to investigate DNS queries, IP addressing, TCP connections, TLS encryption, and network protocol distribution.
 
 ## Tools Used
+
 - Wireshark
 - macOS
 - TCP/IP
 - DNS
-- TLS
+- TLS 1.3
 
-## Investigations
-- DNS queries and responses
-- IP address analysis
-- TCP connection establishment and handshake
-- TLS encryption and secure communication
-- TCP resets
-- TCP retransmissions
-- Duplicate acknowledgments
-- Zero-window events
-- Protocol hierarchy analysis
+## Project Objectives
+
+- Analyze captured network packets.
+- Identify DNS queries and responses.
+- Examine source and destination IP addresses.
+- Investigate TCP connection establishment.
+- Inspect TLS handshake information and encryption.
+- Identify TCP resets, retransmissions, and duplicate acknowledgments.
+- Review network protocol distribution.
 
 ## Key Findings
-- Observed DNS resolution for `teams.cloud.microsoft`.
-- Identified a successful TCP three-way handshake.
-- Observed TLS 1.3 negotiation and encrypted application data.
-- Examined TCP resets, retransmissions, and duplicate acknowledgments.
-- Reviewed protocol distribution across the captured traffic.
 
-## Project Report
-The full investigation, screenshots, packet analysis, and findings are available below:
-
-- [View PDF Report](report/Wireshark_Network_Traffic_Analysis.pdf)
-- [View Word Report](report/Network%20Traffic%20Analysis%20Wireshark.docx)
+| Investigation | Results |
+|---|---|
+| DNS | Successful query and response observed |
+| IP Analysis | IPv6 connection over TCP port 443 identified |
+| TCP | Three-way handshake observed |
+| TLS | TLS 1.3 negotiated |
+| Cipher Suite | TLS_AES_256_GCM_SHA384 |
+| TCP Resets | 5 observed |
+| Retransmissions | 1 spurious retransmission |
+| Duplicate ACKs | 3 observed |
+| Zero Window | No events identified |
 
 ## Skills Demonstrated
+
 - Network traffic analysis
 - Packet inspection
-- DNS troubleshooting
-- TCP/IP fundamentals
-- TLS analysis
-- Network protocol investigation
+- DNS investigation
+- TCP/IP analysis
+- TLS encryption analysis
+- Wireshark display filters
+- Network troubleshooting
+- Security event investigation
+
+## Project Documentation
+
+The full investigation, screenshots, and findings are available in the following reports:
+
+- [PDF Report](report/Network%20Traffic%20Analysis%20Wireshark(1).pdf)
+- [Word Report](report/Network%20Traffic%20Analysis%20Wireshark(1).docx)
+
+## Conclusion
+
+This project provided practical experience analyzing network traffic at the packet level and identifying network communication patterns and potentially unusual TCP behavior.
+
+The findings did not establish malicious activity, demonstrating the importance of investigating network events in context before drawing security conclusions.
