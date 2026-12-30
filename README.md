@@ -2,62 +2,68 @@
 
 ## Project Overview
 
-This project involved analyzing network traffic using Wireshark to understand network communication, inspect protocols, and investigate potentially unusual network behavior.
+This project involved capturing and analyzing network traffic using Wireshark on macOS. The goal was to examine network communication, understand common protocols, and investigate TCP and TLS activity.
 
-A packet capture containing **286 packets** was examined to investigate DNS queries, IP addressing, TCP connections, TLS encryption, and network protocol distribution.
+A total of **286 packets** were captured and analyzed to identify normal network behavior and investigate potentially unusual events.
 
-## Tools Used
+## Project Objectives
+
+- Capture and examine live network traffic.
+- Identify DNS queries and responses.
+- Analyze IP addresses and network communication.
+- Examine TCP connections and the three-way handshake.
+- Investigate TLS encryption and secure communication.
+- Identify TCP resets, retransmissions, and duplicate acknowledgments.
+- Review protocol distribution using Wireshark's Protocol Hierarchy.
+
+## Tools and Technologies
 
 - Wireshark
 - macOS
 - TCP/IP
 - DNS
 - TLS 1.3
-
-## Project Objectives
-
-- Analyze captured network packets.
-- Identify DNS queries and responses.
-- Examine source and destination IP addresses.
-- Investigate TCP connection establishment.
-- Inspect TLS handshake information and encryption.
-- Identify TCP resets, retransmissions, and duplicate acknowledgments.
-- Review network protocol distribution.
+- Network packet analysis
 
 ## Key Findings
 
-| Investigation | Results |
+| Investigation | Finding |
 |---|---|
-| DNS | Successful query and response observed |
-| IP Analysis | IPv6 connection over TCP port 443 identified |
-| TCP | Three-way handshake observed |
-| TLS | TLS 1.3 negotiated |
-| Cipher Suite | TLS_AES_256_GCM_SHA384 |
-| TCP Resets | 5 observed |
-| Retransmissions | 1 spurious retransmission |
-| Duplicate ACKs | 3 observed |
-| Zero Window | No events identified |
+| Packet Capture | 286 packets analyzed |
+| DNS | Successful DNS resolution observed |
+| TCP | TCP three-way handshake identified |
+| TLS | TLS 1.3 observed |
+| Encryption | TLS_AES_256_GCM_SHA384 cipher suite identified |
+| TCP Resets | 5 TCP reset packets observed |
+| Retransmissions | 1 spurious retransmission classification observed |
+| Duplicate ACKs | 3 duplicate acknowledgment packets observed |
+| Zero Window | No zero-window events observed |
 
 ## Skills Demonstrated
 
 - Network traffic analysis
 - Packet inspection
-- DNS investigation
-- TCP/IP analysis
-- TLS encryption analysis
-- Wireshark display filters
-- Network troubleshooting
-- Security event investigation
+- DNS troubleshooting
+- TCP connection analysis
+- TLS and encrypted traffic investigation
+- Network protocol identification
+- Technical documentation
+- Security analysis and interpretation
 
 ## Project Documentation
 
-The full investigation, screenshots, and findings are available in the following reports:
+The complete project report includes the investigation methodology, packet analysis, screenshots, and findings.
 
-- [PDF Report](report/Network%20Traffic%20Analysis%20Wireshark(1).pdf)
-- [Word Report](report/Network%20Traffic%20Analysis%20Wireshark(1).docx)
+- **[View PDF Report](report/Network%20Traffic%20Analysis%20Wireshark.pdf)**
+- **[View Word Report](report/Network%20Traffic%20Analysis%20Wireshark.docx)**
 
 ## Conclusion
 
-This project provided practical experience analyzing network traffic at the packet level and identifying network communication patterns and potentially unusual TCP behavior.
+This project provided practical experience analyzing network traffic and identifying how devices communicate across a network. The investigation demonstrated DNS resolution, TCP connection establishment, and encrypted TLS communication.
 
-The findings did not establish malicious activity, demonstrating the importance of investigating network events in context before drawing security conclusions.
+Although several TCP events were observed, they were not sufficient on their own to establish malicious activity. The findings were interpreted in context rather than automatically treating unusual network behavior as a security threat.
+
+---
+
+**Project Category:** Cybersecurity / Network Security  
+**Primary Tool:** Wireshark
